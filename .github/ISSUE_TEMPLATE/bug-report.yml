@@ -1,0 +1,52 @@
+name: Bug report
+description: Report something in Swale that doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This repository is public, so leave out tokens, secrets and private data. For a problem with your account or a bill, email [hello@swale.io](mailto:hello@swale.io) instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Web app (app.swale.io)
+        - CLI
+        - setup-swale GitHub Action
+        - API
+        - Workflow runs
+        - Task definitions or Hub
+        - Examples
+        - Docs
+        - Agent skills
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you saw, and any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: The steps, and the smallest workflow file that shows the problem if a run is involved.
+  - type: input
+    id: run-id
+    attributes:
+      label: Run ID
+      description: The ID of a run that shows the problem, if there is one.
+  - type: input
+    id: cli-version
+    attributes:
+      label: CLI version
+      description: If the problem is in the CLI.
