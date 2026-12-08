@@ -3,6 +3,3 @@ contact_links:
   - name: Ask a question
     url: https://github.com/orgs/swaleio/discussions/categories/q-a
     about: Ask how to do something with Swale in Discussions.
-  - name: Security vulnerability
-    url: https://swale.io/security
-    about: Report it privately, as this page describes, never in an issue.
