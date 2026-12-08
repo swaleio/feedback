@@ -3,9 +3,6 @@ contact_links:
   - name: Ask a question
     url: https://github.com/orgs/swaleio/discussions/categories/q-a
     about: Ask how to do something with Swale in Discussions.
-  - name: Your account or a bill
-    url: mailto:hello@swale.io
-    about: Email hello@swale.io about anything tied to your account.
   - name: Security vulnerability
     url: https://swale.io/security
     about: Report it privately, as this page describes, never in an issue.
