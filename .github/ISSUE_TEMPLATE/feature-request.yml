@@ -1,0 +1,24 @@
+name: Feature request
+description: Ask for something Swale doesn't do yet.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This repository is public, so leave out tokens, secrets and private data.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: The job you want done, and where Swale gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help?
+      description: How you'd like it to work, if you have an idea.
+  - type: textarea
+    id: workaround
+    attributes:
+      label: What do you do today?
+      description: Any workaround you use now.
